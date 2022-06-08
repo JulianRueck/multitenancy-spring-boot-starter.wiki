@@ -1,4 +1,3 @@
-# Technical Specifications
 ## Program Flow
 ### Interceptor
 The TenantIdInterceptors PreHandle method executes logic before the request is handled. 
